@@ -1,10 +1,10 @@
-# 🤖 Chat-Boat – AI-Powered Chatbot & Image Generator
+# Chat-Boat – AI-Powered Chatbot & Image Generator
 
 Chat-Boat is an AI-powered web application that allows users to interact with an intelligent chatbot, ask questions, generate AI images, and explore creative ideas through a single platform.
 
 The application combines AI-powered conversations and image generation to provide users with an interactive and creative experience.
 
-## 🚀 Features
+##  Features
 
 - **AI Chat:** Have interactive conversations with an AI assistant and get responses to your questions.
 - **AI Image Generation:** Generate images from text prompts using AI.
